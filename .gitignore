@@ -1,0 +1,26 @@
+# Rust build artifacts
+config-center/target/
+config-center/*.db
+config-center/*.db-journal
+
+# Java build artifacts
+java-sdk/out/
+java-sdk/*.class
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
